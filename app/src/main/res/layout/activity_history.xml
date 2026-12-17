@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_m"
+    android:background="?android:windowBackground">
+
+    <TextView
+        style="@style/ScreenTitle"
+        android:text="@string/history_title" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/historyList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/emptyText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="@dimen/spacing_l"
+        android:text="@string/empty_history"
+        android:textSize="@dimen/text_body"
+        android:textColor="?attr/colorOnSurface"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/backButton"
+        style="@style/PrimaryButton"
+        android:layout_marginTop="@dimen/spacing_s"
+        android:text="@string/back" />
+
+    <Button
+        android:id="@+id/clearButton"
+        style="@style/SecondaryButton"
+        android:layout_marginTop="@dimen/spacing_s"
+        android:text="@string/clear_history" />
+</LinearLayout>

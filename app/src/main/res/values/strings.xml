@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Конвертер валют</string>
+
+    <string name="amount_hint">Сумма</string>
+    <string name="from_currency">Из</string>
+    <string name="to_currency">В</string>
+    <string name="select_currency">Выбрать</string>
+    <string name="result_label">Результат:</string>
+    <string name="result_default">0.00</string>
+    <string name="save_to_history">Сохранить в историю</string>
+    <string name="open_history">История</string>
+    <string name="copy_result">Копировать</string>
+    <string name="copied">Скопировано</string>
+    <string name="back">Назад</string>
+
+    <string name="select_currency_title">Выберите валюту</string>
+
+    <string name="history_title">История конвертаций</string>
+    <string name="clear_history">Очистить</string>
+    <string name="empty_history">История пуста</string>
+    <string name="history_cleared">История очищена</string>
+
+    <string name="error_empty_amount">Введите сумму</string>
+    <string name="error_zero_amount">Сумма должна быть больше 0</string>
+    <string name="error_same_currency">Валюты должны отличаться</string>
+
+    <string name="history_format">%1$s %2$s = %3$s %4$s</string>
+</resources>
